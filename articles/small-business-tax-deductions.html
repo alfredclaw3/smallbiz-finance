@@ -1,0 +1,327 @@
+---
+layout: default
+---
+<article class="article" itemscope itemtype="https://schema.org/Article">
+  <div class="container container--narrow">
+    <header class="article-header">
+      <div class="article-meta">
+        {% if page.categories %}
+        <span class="article-category">{{ page.categories | first }}</span>
+        {% endif %}
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%B %-d, %Y" }}
+        </time>
+        {% if page.last_modified %}
+        · Updated {{ page.last_modified | date: "%B %-d, %Y" }}
+        {% endif %}
+      </div>
+      <h1 class="article-title" itemprop="headline">50 Small Business Tax Deductions You Don't Want to Miss in 2026</h1>
+      <p class="article-description" itemprop="description">A comprehensive list of 50 tax deductions every small business owner should know about. Stop leaving money on the table — this CPA-written guide covers everything from home office to vehicle expenses.</p>
+      <div class="article-byline">
+        <div class="author-info" itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <span class="author-avatar">👩‍💼</span>
+          <div>
+            <span class="author-name" itemprop="name">{{ page.author | default: site.author.name }}</span>
+            <span class="reading-time">{% assign words = content | number_of_words %}{% assign minutes = words | divided_by: 238 %}{{ minutes | at_least: 1 }} min read</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="article-toc">
+      <details open>
+        <summary><strong>📋 Table of Contents</strong></summary>
+        <nav>
+          {{ content | toc_only }}
+        </nav>
+      </details>
+    </div>
+
+    <div class="article-body" itemprop="articleBody">
+      <p>Every dollar of tax deductions you miss is money you&#39;re handing to the IRS unnecessarily. After 15 years as a CPA working with small business owners, I can tell you that the average business leaves $5,000-$12,000 in deductions on the table every year.</p>
+<p>That changes today.</p>
+<p>This guide covers 50 legitimate tax deductions that most small businesses qualify for. Some are obvious. Others are frequently overlooked. All of them reduce your taxable income — which means more money stays in your business.</p>
+<blockquote>
+<p><strong>Important:</strong> Tax law changes frequently. This guide reflects 2026 tax law as of February 2026. Always confirm deductions with a qualified tax professional for your specific situation.</p>
+</blockquote>
+<h2>How Tax Deductions Work (Quick Refresher)</h2>
+<p>A tax deduction reduces your <strong>taxable income</strong>, not your tax bill directly. If you&#39;re in the 24% tax bracket and take a $1,000 deduction, you save $240 in federal income tax plus self-employment tax savings.</p>
+<p>For self-employed individuals, the effective tax savings on a $1,000 deduction is approximately:</p>
+<ul>
+<li><strong>Federal income tax:</strong> $220-$370 (depending on bracket)</li>
+<li><strong>Self-employment tax:</strong> $153 (15.3% × 50%)</li>
+<li><strong>State income tax:</strong> $0-$130 (varies by state)</li>
+<li><strong>Total savings:</strong> $373-$653 per $1,000 deducted</li>
+</ul>
+<p>That&#39;s real money. Every deduction counts.</p>
+<h2>Office &amp; Workspace Deductions</h2>
+<h3>1. Home Office Deduction</h3>
+<p>If you use a dedicated space in your home regularly and exclusively for business, you can deduct a portion of your housing costs. Two methods:</p>
+<p><strong>Simplified method:</strong> $5 per square foot, up to 300 square feet. Maximum deduction: $1,500. Easy to calculate, no complex records needed.</p>
+<p><strong>Regular method:</strong> Calculate the percentage of your home used for business (office square footage ÷ total home square footage), then apply that percentage to your mortgage interest, rent, utilities, insurance, repairs, and depreciation.</p>
+<p><strong>Example:</strong> Your home office is 200 sq ft in a 2,000 sq ft house (10%). Your annual housing costs total $24,000. Deduction: $2,400. That&#39;s $900 more than the simplified method.</p>
+<p><strong>Pro tip:</strong> The regular method almost always produces a larger deduction if your office is a meaningful percentage of your home. Track your housing expenses — it&#39;s worth the extra record-keeping.</p>
+<h3>2. Office Rent</h3>
+<p>If you rent office, retail, or warehouse space, the full rent is deductible as a business expense. This includes co-working space memberships and shared office arrangements.</p>
+<h3>3. Office Supplies</h3>
+<p>Pens, paper, printer ink, sticky notes, envelopes, staples — it adds up. Everything you buy for your office is deductible. Keep receipts or use your business credit card for an automatic paper trail.</p>
+<h3>4. Office Furniture &amp; Equipment</h3>
+<p>Desks, chairs, filing cabinets, shelving, lighting. Under Section 179, you can often deduct the full purchase price in the year you buy it (instead of depreciating it over several years). The 2026 Section 179 limit is over $1.2 million — more than enough for any small business.</p>
+<h3>5. Computers &amp; Technology</h3>
+<p>Laptops, monitors, keyboards, mice, printers, scanners, external drives, webcams. If you use them for business, they&#39;re deductible. If you also use them personally, deduct the business-use percentage.</p>
+<h3>6. Software Subscriptions</h3>
+<p>Every software subscription you use for business:</p>
+<ul>
+<li>Accounting software (<a href="%5BAFFILIATE_LINK_QBO%5D">QuickBooks</a>, <a href="%5BAFFILIATE_LINK_XERO%5D">Xero</a>, etc.)</li>
+<li>Project management (Asana, Monday, Trello)</li>
+<li>Design tools (Adobe Creative Cloud, Canva Pro)</li>
+<li>Communication (Slack, Zoom, Microsoft 365)</li>
+<li>CRM software (HubSpot, Salesforce)</li>
+<li>Website hosting and domain names</li>
+<li>Email marketing (Mailchimp, ConvertKit)</li>
+</ul>
+<h3>7. Phone &amp; Internet</h3>
+<p>Your business phone line is fully deductible. If you use a personal phone for business, deduct the business-use percentage. Same for internet service — if you work from home and use internet 60% for business, deduct 60% of the cost.</p>
+<h2>Vehicle &amp; Travel Deductions</h2>
+<h3>8. Vehicle Expenses (Standard Mileage)</h3>
+<p>For 2026, the IRS standard mileage rate is $0.70 per mile (check for updates). If you drive 10,000 business miles per year, that&#39;s a $7,000 deduction. Track every business trip with a mileage app like MileIQ or your accounting software&#39;s built-in tracker.</p>
+<p>Business miles include:</p>
+<ul>
+<li>Driving to client meetings</li>
+<li>Trips to the office supply store</li>
+<li>Driving to the post office or bank</li>
+<li>Travel between job sites</li>
+<li>Driving to professional development events</li>
+</ul>
+<p><strong>Not deductible:</strong> Your daily commute from home to a regular office.</p>
+<h3>9. Vehicle Expenses (Actual Expense Method)</h3>
+<p>Instead of the standard mileage rate, you can deduct the actual cost of operating your vehicle for business: gas, insurance, maintenance, repairs, registration, depreciation, lease payments. Calculate the business-use percentage and apply it to total costs.</p>
+<p><strong>Which method is better?</strong> It depends on your vehicle costs and mileage. Generally:</p>
+<ul>
+<li>High mileage, economical car → Standard mileage wins</li>
+<li>Expensive vehicle, moderate mileage → Actual expense wins</li>
+</ul>
+<p>You must choose one method in the first year you use the vehicle for business, and there are rules about switching. Consult your CPA.</p>
+<h3>10. Parking &amp; Tolls</h3>
+<p>Business-related parking fees and tolls are deductible under either mileage method. Keep receipts or use an app that tracks them.</p>
+<h3>11. Business Travel</h3>
+<p>Flights, hotels, rental cars, and ground transportation for business trips are fully deductible. The trip must be primarily for business purposes.</p>
+<p><strong>Key rules:</strong></p>
+<ul>
+<li>Domestic travel: All transportation and lodging costs are deductible if the trip is primarily for business</li>
+<li>International travel: Must allocate between business and personal days if you extend the trip</li>
+<li>Lavish or extravagant expenses are not deductible — keep it reasonable</li>
+</ul>
+<h3>12. Meals During Business Travel</h3>
+<p>Meals while traveling for business are 50% deductible (the IRS assumes you&#39;d eat regardless — they let you deduct the premium of eating out). Keep receipts showing the restaurant, amount, date, and who attended.</p>
+<h3>13. Meals With Clients or Business Associates</h3>
+<p>Business meals with clients, prospects, or business associates are 50% deductible. Document the business purpose, who attended, and what was discussed. A note on the receipt is sufficient.</p>
+<h2>Marketing &amp; Advertising Deductions</h2>
+<h3>14. Advertising Costs</h3>
+<p>All advertising expenses are deductible:</p>
+<ul>
+<li>Google Ads, Facebook Ads, LinkedIn Ads</li>
+<li>Print advertising (newspapers, magazines, flyers)</li>
+<li>Radio and TV advertising</li>
+<li>Billboard and outdoor advertising</li>
+<li>Direct mail campaigns</li>
+</ul>
+<h3>15. Website Expenses</h3>
+<p>Your website is a business asset. Deductible costs include:</p>
+<ul>
+<li>Domain registration and renewal</li>
+<li>Web hosting</li>
+<li>Website design and development</li>
+<li>Content creation</li>
+<li>SEO services</li>
+<li>SSL certificates</li>
+<li>Website maintenance and updates</li>
+</ul>
+<h3>16. Business Cards &amp; Printed Materials</h3>
+<p>Business cards, brochures, flyers, catalogs, letterhead, branded envelopes — all deductible.</p>
+<h3>17. Social Media &amp; Content Marketing</h3>
+<p>Costs related to managing your social media presence and creating content: social media management tools, freelance content writers, graphic designers, video production, stock photos.</p>
+<h3>18. Sponsorships &amp; Promotional Events</h3>
+<p>Sponsoring a local sports team, charity event, or community organization is deductible as advertising if there&#39;s a clear business benefit (your name/logo is displayed, you&#39;re mentioned as a sponsor).</p>
+<h2>Employee &amp; Contractor Deductions</h2>
+<h3>19. Employee Wages &amp; Salaries</h3>
+<p>Everything you pay employees is deductible: salaries, hourly wages, bonuses, commissions. This is typically the largest deduction for businesses with employees.</p>
+<h3>20. Employer Payroll Taxes</h3>
+<p>The employer portion of FICA taxes (Social Security and Medicare), federal unemployment tax (FUTA), and state unemployment tax (SUTA) are all deductible.</p>
+<h3>21. Employee Benefits</h3>
+<p>Health insurance premiums, retirement plan contributions (employer match), life insurance, disability insurance, education assistance — all deductible.</p>
+<h3>22. Independent Contractor Payments</h3>
+<p>Payments to freelancers, consultants, and independent contractors are fully deductible. Remember to issue 1099-NEC forms for anyone you pay $600 or more during the year.</p>
+<h3>23. Payroll Processing Fees</h3>
+<p>Fees paid to payroll services like Gusto, ADP, or Paychex are deductible business expenses.</p>
+<h2>Insurance Deductions</h2>
+<h3>24. Business Insurance</h3>
+<p>General liability, professional liability (errors &amp; omissions), product liability, property insurance, cyber liability — all deductible.</p>
+<h3>25. Health Insurance (Self-Employed)</h3>
+<p>If you&#39;re self-employed and not eligible for an employer-sponsored plan through a spouse, you can deduct 100% of your health insurance premiums. This includes medical, dental, and vision coverage for yourself, your spouse, and your dependents.</p>
+<p>This is an <strong>above-the-line deduction</strong>, meaning it reduces your adjusted gross income even if you don&#39;t itemize. It&#39;s one of the most valuable deductions available to self-employed individuals.</p>
+<h3>26. Workers&#39; Compensation Insurance</h3>
+<p>Required in most states for businesses with employees. Fully deductible.</p>
+<h3>27. Business Vehicle Insurance</h3>
+<p>The business portion of your vehicle insurance is deductible (if using the actual expense method — it&#39;s included in the standard mileage rate).</p>
+<h2>Professional Services Deductions</h2>
+<h3>28. Accounting &amp; Tax Preparation Fees</h3>
+<p>Fees paid to CPAs, bookkeepers, and tax preparers for business-related services are deductible. This includes the cost of tax preparation software used for your business return.</p>
+<h3>29. Legal Fees</h3>
+<p>Attorney fees for business-related legal services: contract drafting, trademark registration, business formation, employment law advice, lease review. Not deductible: legal fees for personal matters or for defending against criminal charges.</p>
+<h3>30. Consulting Fees</h3>
+<p>Payments to business consultants, marketing consultants, IT consultants, and other professional advisors are deductible.</p>
+<h3>31. Professional Memberships &amp; Dues</h3>
+<p>Dues paid to professional organizations, trade associations, chambers of commerce, and industry groups. <strong>Not deductible:</strong> Country club or social club memberships.</p>
+<h2>Financial Deductions</h2>
+<h3>32. Business Loan Interest</h3>
+<p>Interest on business loans, business lines of credit, and business credit cards is deductible. This includes SBA loans, equipment financing, and merchant cash advances.</p>
+<h3>33. Bank Fees</h3>
+<p>Monthly account maintenance fees, wire transfer fees, overdraft fees, check ordering fees — all deductible if they&#39;re on your business accounts.</p>
+<h3>34. Credit Card Processing Fees</h3>
+<p>The fees charged by Stripe, Square, PayPal, or your credit card processor for accepting customer payments. These typically run 2.5-3.5% of each transaction and add up quickly.</p>
+<h3>35. Bad Debt</h3>
+<p>If a client owes you money and you&#39;ve determined it&#39;s uncollectable, you can deduct the bad debt. You must have previously recorded the income (accrual basis) and made reasonable efforts to collect.</p>
+<h2>Education &amp; Development Deductions</h2>
+<h3>36. Professional Development</h3>
+<p>Courses, workshops, seminars, conferences, and training programs that maintain or improve skills needed in your current business. This includes online courses (Udemy, Coursera, LinkedIn Learning), industry conferences, and professional certification programs.</p>
+<p><strong>Key rule:</strong> The education must relate to your current business. You can&#39;t deduct law school tuition if you&#39;re a plumber — that&#39;s preparing for a new career, not improving your current skills.</p>
+<h3>37. Books &amp; Subscriptions</h3>
+<p>Business-related books, trade publications, industry magazines, newspaper subscriptions, and online information services. That $15/month Wall Street Journal subscription? Deductible.</p>
+<h3>38. Certification &amp; License Fees</h3>
+<p>Costs to obtain and renew professional licenses, certifications, and permits required for your business.</p>
+<h2>Operations Deductions</h2>
+<h3>39. Shipping &amp; Postage</h3>
+<p>All shipping costs for business purposes: USPS, UPS, FedEx, DHL, courier services. This includes postage for mailing invoices, contracts, and marketing materials.</p>
+<h3>40. Utilities</h3>
+<p>Electricity, gas, water, trash removal for your business location. If you work from home, this is included in your home office deduction calculation.</p>
+<h3>41. Repairs &amp; Maintenance</h3>
+<p>Costs to repair and maintain business property, equipment, and vehicles. This includes cleaning services for your office, HVAC maintenance, plumbing repairs, and equipment servicing.</p>
+<h3>42. Supplies &amp; Materials</h3>
+<p>Raw materials, manufacturing supplies, packaging materials, cleaning supplies — anything consumed in the course of doing business.</p>
+<h3>43. Inventory (Cost of Goods Sold)</h3>
+<p>If you sell physical products, the cost of purchasing or manufacturing your inventory is deductible as cost of goods sold (COGS). This includes raw materials, manufacturing labor, and shipping costs to receive inventory.</p>
+<h2>Tax-Specific Deductions</h2>
+<h3>44. Self-Employment Tax Deduction</h3>
+<p>You can deduct the employer-equivalent portion of your self-employment tax (half of your SE tax) as an above-the-line deduction. This is calculated automatically on your tax return, but it&#39;s worth understanding — it reduces your adjusted gross income.</p>
+<h3>45. Qualified Business Income (QBI) Deduction</h3>
+<p>The Section 199A deduction allows eligible self-employed individuals and pass-through business owners to deduct up to 20% of their qualified business income. This is one of the most significant tax benefits available to small businesses.</p>
+<p><strong>Limitations apply</strong> based on your total taxable income, type of business, and W-2 wages paid. For 2026, the full deduction phases out for service businesses above certain income thresholds. Your CPA can calculate this for you.</p>
+<h3>46. State &amp; Local Business Taxes</h3>
+<p>State income taxes paid on business income, business personal property taxes, and business license taxes are deductible on your federal return (subject to the SALT cap for pass-through entities in some situations).</p>
+<h3>47. Sales Tax Paid on Business Purchases</h3>
+<p>Sales tax you pay on business purchases is deductible as part of the cost of the item. (Sales tax you <em>collect</em> from customers is not income and not a deduction — it&#39;s a pass-through liability.)</p>
+<h2>Often-Overlooked Deductions</h2>
+<h3>48. Startup Costs</h3>
+<p>If you started your business in 2026, you can deduct up to $5,000 in startup costs in your first year (with the remainder amortized over 15 years). Startup costs include market research, advertising before opening, travel to scope out locations, and training expenses.</p>
+<h3>49. Retirement Plan Contributions</h3>
+<p>Contributions to SEP-IRAs, SIMPLE IRAs, or Solo 401(k) plans are deductible and reduce your taxable income. A Solo 401(k) allows you to contribute up to $23,500 as an employee plus up to 25% of net self-employment income as the employer — potentially over $69,000 total for 2026.</p>
+<p>This is both a tax deduction and retirement savings. It&#39;s the closest thing to a no-brainer in tax planning.</p>
+<h3>50. Charitable Contributions (C-Corps)</h3>
+<p>If your business is a C-Corporation, charitable donations are deductible at the corporate level (up to 10% of taxable income). For sole proprietors, partnerships, and S-Corps, charitable deductions flow through to your personal return.</p>
+<p><strong>Creative strategy for pass-through entities:</strong> Instead of donating cash, donate inventory or services at fair market value. The tax treatment can be more favorable.</p>
+<h2>Deductions You Think Are Deductible (But Aren&#39;t)</h2>
+<p>Let&#39;s clear up some common misconceptions:</p>
+<p><strong>❌ Federal income tax payments.</strong> You cannot deduct federal income tax on your federal return. (State income tax is deductible, subject to SALT cap.)</p>
+<p><strong>❌ Political contributions.</strong> Donations to political campaigns, parties, or PACs are never deductible as business expenses.</p>
+<p><strong>❌ Fines and penalties.</strong> Traffic tickets, regulatory fines, and tax penalties are not deductible. The IRS doesn&#39;t subsidize your rule-breaking.</p>
+<p><strong>❌ Personal expenses disguised as business expenses.</strong> That vacation you called a &quot;business trip&quot; where you spent one hour at a conference and six days at the beach? The IRS won&#39;t buy it.</p>
+<p><strong>❌ Clothing (unless truly specialized).</strong> Regular business attire (suits, dresses, shoes) is not deductible even if you only wear it for work. Uniforms, safety gear, and branded clothing with company logos may qualify.</p>
+<p><strong>❌ Commuting costs.</strong> Driving from your home to your regular office is a personal expense, not a business deduction. (Driving from your office to a client meeting is deductible.)</p>
+<h2>How to Track Your Deductions</h2>
+<p>Good record-keeping is the difference between claiming deductions confidently and hoping for the best.</p>
+<h3>Use Accounting Software</h3>
+<p><a href="%5BAFFILIATE_LINK_QBO%5D">QuickBooks Online</a> or <a href="%5BAFFILIATE_LINK_XERO%5D">Xero</a> automatically categorizes expenses when connected to your bank accounts. Set up your categories to align with IRS deduction categories, and your tax preparation is already half done.</p>
+<h3>Keep Receipts</h3>
+<p>The IRS requires receipts for expenses over $75 and for all lodging expenses regardless of amount. Best practice: photograph every receipt immediately using your accounting software&#39;s mobile app.</p>
+<h3>Maintain a Mileage Log</h3>
+<p>For vehicle deductions, you need a contemporaneous mileage log showing the date, destination, business purpose, and miles driven. A mileage tracking app is the easiest solution.</p>
+<h3>Document Business Purpose</h3>
+<p>For meals, travel, and entertainment-adjacent expenses, note the business purpose: who you met with, what was discussed, and how it relates to your business. A quick note on the receipt is sufficient.</p>
+<h3>Separate Business and Personal</h3>
+<p>Use dedicated business bank accounts and credit cards for all business expenses. This creates a clean audit trail and makes deduction tracking automatic. (If you haven&#39;t done this yet, read our <a href="/articles/how-to-do-bookkeeping-small-business/">bookkeeping guide</a>.)</p>
+<h2>Tax Planning Strategies for Maximum Deductions</h2>
+<p>Beyond knowing what&#39;s deductible, smart timing can maximize your tax savings:</p>
+<h3>Accelerate Expenses in High-Income Years</h3>
+<p>If you had a great year and expect lower income next year, buy equipment, prepay insurance, or stock up on supplies before December 31. Pull deductions into the high-income year where they save you more.</p>
+<h3>Defer Income When Possible</h3>
+<p>On cash basis, you can delay sending invoices in late December until January to push income into the next tax year. Combined with accelerating expenses, this can significantly reduce your current-year tax bill.</p>
+<h3>Max Out Retirement Contributions</h3>
+<p>SEP-IRA and Solo 401(k) contributions are the most powerful deductions available to self-employed individuals. You have until your tax filing deadline (including extensions) to make SEP-IRA contributions for the prior year.</p>
+<h3>Consider Entity Structure</h3>
+<p>Your business structure affects which deductions you qualify for and how you&#39;re taxed. Sole proprietors, S-Corp owners, and C-Corp owners have different rules. If your business earns over $80,000-$100,000 in net profit, an S-Corp election might save you thousands in self-employment tax. Talk to your CPA about this.</p>
+<h3>Bunch Deductions Strategically</h3>
+<p>Some deductions have thresholds or phase-outs. Timing large purchases or charitable contributions to &quot;bunch&quot; them into a single year can push you over thresholds and maximize your benefit.</p>
+<h2>Your Tax Deduction Action Plan</h2>
+<p>Here&#39;s what to do right now:</p>
+<ol>
+<li><p><strong>Review this list against your current expenses.</strong> Are you missing any deductions? Most people find at least 3-5 they hadn&#39;t been claiming.</p>
+</li>
+<li><p><strong>Set up proper tracking.</strong> If you&#39;re not using accounting software, start today. <a href="%5BAFFILIATE_LINK_WAVE%5D">Wave</a> is free. <a href="%5BAFFILIATE_LINK_QBO%5D">QuickBooks</a> is the gold standard.</p>
+</li>
+<li><p><strong>Start a mileage log.</strong> Download a mileage tracking app today. Lost mileage deductions are one of the most common mistakes I see.</p>
+</li>
+<li><p><strong>Schedule a CPA consultation.</strong> A one-hour meeting with a tax professional typically costs $150-$300 and saves thousands in missed deductions and tax planning opportunities.</p>
+</li>
+<li><p><strong>Set aside estimated taxes.</strong> Remember, deductions reduce your tax bill — they don&#39;t eliminate it. Set aside 25-30% of net profit for federal and state taxes, adjusted for your deductions.</p>
+</li>
+</ol>
+<hr>
+<p><em>This article was written by Sarah Chen, CPA. Tax law is complex and changes frequently. While we strive for accuracy, this guide is for educational purposes and does not constitute personalized tax advice. Consult a qualified tax professional for your specific situation.</em></p>
+
+    </div>
+
+    <footer class="article-footer">
+      {% if page.tags %}
+      <div class="article-tags">
+        {% for tag in page.tags %}
+        <span class="tag">#{{ tag }}</span>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="article-cta" id="starter-kit">
+        <div class="cta-box">
+          <h2>📚 Get Our Free Bookkeeping Starter Kit</h2>
+          <p>Everything you need to set up your small business books the right way — chart of accounts template, monthly checklist, and our top software recommendations.</p>
+          <form class="cta-form" action="#" method="POST">
+            <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit">Send Me the Kit →</button>
+          </form>
+          <p class="cta-fine-print">No spam. Unsubscribe anytime. We respect your inbox.</p>
+        </div>
+      </div>
+
+      <div class="article-share">
+        <strong>Found this helpful?</strong> Share it with a fellow business owner:
+        <div class="share-buttons">
+          <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url }}&text={{ page.title | uri_escape }}" target="_blank" rel="noopener" class="share-btn share-twitter">Twitter</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener" class="share-btn share-linkedin">LinkedIn</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" rel="noopener" class="share-btn share-facebook">Facebook</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ page.author | default: site.author.name | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ site.title | jsonify }}
+  },
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ page.url | absolute_url }}"
+  }
+}
+</script>

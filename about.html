@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}About SmallBiz Finance Hub | SmallBiz Finance Hub{% else %}SmallBiz Finance Hub — {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta name="author" content="{{ site.author.name }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{% if page.title %}About SmallBiz Finance Hub{% else %}SmallBiz Finance Hub{% endif %}">
+  <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="SmallBiz Finance Hub">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:image" content="{{ '/assets/images/og-default.jpg' | absolute_url }}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if page.title %}About SmallBiz Finance Hub{% else %}SmallBiz Finance Hub{% endif %}">
+  <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+
+  <!-- Google Analytics -->
+  {% if site.google_analytics and jekyll.environment == 'production' %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.google_analytics }}');
+  </script>
+  {% endif %}
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SmallBiz Finance Hub",
+    "url": "{{ site.url }}",
+    "description": "{{ site.description }}"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="{{ '/' | relative_url }}" class="site-logo">
+          <span class="logo-icon">📊</span>
+          <span class="logo-text">SmallBiz Finance Hub</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" role="navigation">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/articles/' | relative_url }}">Articles</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+          <a href="#newsletter" class="nav-cta">Free Starter Kit</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="page-content">
+<div class="container container--narrow">
+
+<h1>About SmallBiz Finance Hub</h1>
+<h2>Why We Built This</h2>
+<p>Most financial advice online falls into two categories: oversimplified blog posts that tell you nothing useful, or jargon-heavy technical articles written for other accountants.</p>
+<p>Neither helps a small business owner who just needs to know how to set up their books, choose the right software, or figure out which tax deductions they&#39;re missing.</p>
+<p>SmallBiz Finance Hub exists to fill that gap.</p>
+<h2>Who We Are</h2>
+<p>This site was founded by <strong>Sarah Chen, CPA</strong> — a licensed Certified Public Accountant with over 15 years of experience working with small businesses across the United States.</p>
+<p>Over the course of her career, Sarah has:</p>
+<ul>
+<li>Set up accounting systems for 200+ small businesses</li>
+<li>Prepared tax returns for sole proprietors, partnerships, LLCs, S-Corps, and C-Corps</li>
+<li>Helped clients collectively save millions of dollars in taxes through proper planning</li>
+<li>Seen every bookkeeping mistake in the book (and fixed most of them)</li>
+</ul>
+<p>Sarah started SmallBiz Finance Hub because she kept answering the same questions from new clients: <em>How do I do my bookkeeping? Which software should I use? What can I write off?</em></p>
+<p>Instead of answering those questions one client at a time, she decided to build a resource that anyone could access for free.</p>
+<h2>Our Approach</h2>
+<p><strong>Expert-written content.</strong> Every article on this site is written or reviewed by a licensed CPA. We don&#39;t publish content from freelance writers who&#39;ve never filed a business tax return.</p>
+<p><strong>AI-assisted, human-verified.</strong> We use AI tools to help research, draft, and format our content — because it lets us produce more comprehensive guides faster. But every piece of advice is verified against current tax law and reviewed by a CPA before publication. AI helps us scale; expertise ensures accuracy.</p>
+<p><strong>Practical, not theoretical.</strong> We don&#39;t write textbook explanations. We write guides based on what we&#39;ve seen work (and fail) with real businesses. If an approach sounds good in theory but doesn&#39;t work in practice, we&#39;ll tell you.</p>
+<p><strong>Transparent about affiliates.</strong> Some of our articles include affiliate links to software and services we recommend. We earn a commission if you sign up through those links — at no extra cost to you. We only recommend products we&#39;ve personally used with clients. Our editorial opinions are never influenced by affiliate relationships.</p>
+<h2>What We Cover</h2>
+<ul>
+<li><strong>Accounting Software</strong> — Honest comparisons based on real-world use, not marketing claims</li>
+<li><strong>Bookkeeping</strong> — Step-by-step guides for setting up and maintaining your books</li>
+<li><strong>Taxes</strong> — Deductions, planning strategies, and compliance guidance</li>
+<li><strong>Financial Management</strong> — Cash flow, budgeting, and financial decision-making</li>
+<li><strong>Payroll</strong> — Setting up and managing employee payroll</li>
+<li><strong>Business Finance</strong> — Loans, credit, and funding options</li>
+</ul>
+<h2>Important Disclaimer</h2>
+<p>SmallBiz Finance Hub provides <strong>general financial information and education</strong>. Our content is not personalized financial, tax, or legal advice.</p>
+<p>Tax law is complex, changes frequently, and varies by state. What applies to one business may not apply to another. <strong>Always consult a qualified CPA or tax professional</strong> for advice specific to your situation.</p>
+<p>We strive for accuracy, but we cannot guarantee that all information is current or complete at the time you read it.</p>
+<h2>Get in Touch</h2>
+<p>Have a question about an article? Spotted an error? Want to suggest a topic?</p>
+<p><strong>Email:</strong> <a href="mailto:sarah@smallbizfinancehub.com">sarah@smallbizfinancehub.com</a></p>
+<p>We read every email. Due to volume, we can&#39;t provide personalized tax or accounting advice via email — but we&#39;re happy to hear from you and consider your topic suggestions for future articles.</p>
+</div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>SmallBiz Finance Hub</h3>
+          <p>{{ site.tagline }}</p>
+          <p class="footer-disclaimer">This site provides general financial information, not personalized advice. Consult a qualified CPA for your specific situation.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="{{ '/articles/best-accounting-software-small-business/' | relative_url }}">Best Accounting Software</a></li>
+            <li><a href="{{ '/articles/how-to-do-bookkeeping-small-business/' | relative_url }}">Bookkeeping Guide</a></li>
+            <li><a href="{{ '/articles/small-business-tax-deductions/' | relative_url }}">Tax Deductions</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="{{ '/about/' | relative_url }}">About Us</a></li>
+            <li><a href="mailto:{{ site.author.email }}">Contact</a></li>
+            <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; {{ 'now' | date: "%Y" }} SmallBiz Finance Hub. All rights reserved.</p>
+        <p class="affiliate-disclosure">Some links on this site are affiliate links. We may earn a commission at no extra cost to you. <a href="{{ '/disclosure/' | relative_url }}">Full disclosure</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function() {
+      const nav = document.querySelector('.site-nav');
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('is-open');
+    });
+  </script>
+</body>
+</html>

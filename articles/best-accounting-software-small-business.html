@@ -1,0 +1,369 @@
+---
+layout: default
+---
+<article class="article" itemscope itemtype="https://schema.org/Article">
+  <div class="container container--narrow">
+    <header class="article-header">
+      <div class="article-meta">
+        {% if page.categories %}
+        <span class="article-category">{{ page.categories | first }}</span>
+        {% endif %}
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%B %-d, %Y" }}
+        </time>
+        {% if page.last_modified %}
+        · Updated {{ page.last_modified | date: "%B %-d, %Y" }}
+        {% endif %}
+      </div>
+      <h1 class="article-title" itemprop="headline">Best Accounting Software for Small Business in 2026</h1>
+      <p class="article-description" itemprop="description">We compared QuickBooks Online, Xero, FreshBooks, and Wave side by side. Here's which accounting software actually fits your small business — based on features, pricing, and real-world use.</p>
+      <div class="article-byline">
+        <div class="author-info" itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <span class="author-avatar">👩‍💼</span>
+          <div>
+            <span class="author-name" itemprop="name">{{ page.author | default: site.author.name }}</span>
+            <span class="reading-time">{% assign words = content | number_of_words %}{% assign minutes = words | divided_by: 238 %}{{ minutes | at_least: 1 }} min read</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="article-toc">
+      <details open>
+        <summary><strong>📋 Table of Contents</strong></summary>
+        <nav>
+          {{ content | toc_only }}
+        </nav>
+      </details>
+    </div>
+
+    <div class="article-body" itemprop="articleBody">
+      <p>Choosing the right accounting software is one of the most important financial decisions you&#39;ll make as a small business owner. The wrong choice wastes hours every month. The right one practically runs your books for you.</p>
+<p>I&#39;ve set up accounting systems for over 200 small businesses in my career as a CPA. I&#39;ve migrated clients between platforms, cleaned up messes caused by bad software choices, and watched businesses transform when they finally found the right fit.</p>
+<p>This guide reflects that experience. I&#39;m not just listing features from marketing pages — I&#39;m telling you what actually matters when you&#39;re running a real business.</p>
+<h2>Quick Comparison: The Best Accounting Software at a Glance</h2>
+<p>Before we dive deep, here&#39;s where each platform shines:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>QuickBooks Online</th>
+<th>Xero</th>
+<th>FreshBooks</th>
+<th>Wave</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Best For</strong></td>
+<td>Most small businesses</td>
+<td>Growing businesses with inventory</td>
+<td>Freelancers &amp; service businesses</td>
+<td>Startups on a budget</td>
+</tr>
+<tr>
+<td><strong>Starting Price</strong></td>
+<td>$30/mo</td>
+<td>$15/mo</td>
+<td>$19/mo</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><strong>Invoicing</strong></td>
+<td>★★★★☆</td>
+<td>★★★★☆</td>
+<td>★★★★★</td>
+<td>★★★☆☆</td>
+</tr>
+<tr>
+<td><strong>Expense Tracking</strong></td>
+<td>★★★★★</td>
+<td>★★★★☆</td>
+<td>★★★☆☆</td>
+<td>★★★☆☆</td>
+</tr>
+<tr>
+<td><strong>Reporting</strong></td>
+<td>★★★★★</td>
+<td>★★★★★</td>
+<td>★★★☆☆</td>
+<td>★★☆☆☆</td>
+</tr>
+<tr>
+<td><strong>Payroll</strong></td>
+<td>Built-in (add-on)</td>
+<td>Via partner apps</td>
+<td>Built-in (add-on)</td>
+<td>Built-in (paid)</td>
+</tr>
+<tr>
+<td><strong>Inventory</strong></td>
+<td>Good</td>
+<td>Excellent</td>
+<td>Basic</td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Learning Curve</strong></td>
+<td>Moderate</td>
+<td>Moderate</td>
+<td>Easy</td>
+<td>Easy</td>
+</tr>
+<tr>
+<td><strong>CPA Compatibility</strong></td>
+<td>★★★★★</td>
+<td>★★★★☆</td>
+<td>★★★☆☆</td>
+<td>★★☆☆☆</td>
+</tr>
+</tbody></table>
+<h2>1. QuickBooks Online — Best for Most Small Businesses</h2>
+<p><a href="%5BAFFILIATE_LINK_QBO%5D"><strong>Try QuickBooks Online →</strong></a></p>
+<p>QuickBooks Online (QBO) is the industry standard for a reason. About 80% of small business accountants and bookkeepers use it, which means finding help is never a problem. If you don&#39;t have a strong reason to choose something else, QuickBooks is the safe, smart choice.</p>
+<h3>What QuickBooks Does Best</h3>
+<p><strong>Bank connections that actually work.</strong> QBO connects to over 14,000 financial institutions. More importantly, its bank feed matching algorithm is the best in the business. After a few weeks of categorizing transactions, it starts predicting the correct categories with impressive accuracy. For a busy business owner, this alone saves hours every month.</p>
+<p><strong>The reporting is exceptional.</strong> Profit &amp; Loss, Balance Sheet, Cash Flow Statement, Accounts Receivable Aging, custom reports — QuickBooks generates all of them reliably. When tax season rolls around, your CPA will thank you. I can pull everything I need for a client&#39;s tax return directly from QBO in about 15 minutes.</p>
+<p><strong>Receipt capture works seamlessly.</strong> Snap a photo of a receipt with the mobile app, and QBO matches it to the corresponding transaction. For business owners who used to have a shoebox of receipts at year-end, this is life-changing.</p>
+<p><strong>Third-party integrations are unmatched.</strong> QBO connects with virtually every business tool: Shopify, Square, PayPal, Stripe, Gusto, TSheets, Bill.com, and hundreds more. Whatever your tech stack looks like, QBO probably integrates with it.</p>
+<h3>Where QuickBooks Falls Short</h3>
+<p><strong>Pricing has increased aggressively.</strong> The Simple Start plan is $30/month (often discounted to $15/month for the first three months). The Plus plan — which most growing businesses need — runs $90/month. That&#39;s a significant jump from just a few years ago.</p>
+<p><strong>The interface can feel cluttered.</strong> QBO has so many features that the navigation isn&#39;t always intuitive. New users sometimes feel overwhelmed. It&#39;s not that it&#39;s hard to learn — it just takes a few sessions to figure out where everything lives.</p>
+<p><strong>Customer support has declined.</strong> This is the most common complaint I hear from clients. Hold times are long, and the first-tier support agents often can&#39;t resolve complex issues. For tricky problems, you&#39;re better off asking your accountant.</p>
+<h3>QuickBooks Online Pricing (2026)</h3>
+<ul>
+<li><strong>Simple Start:</strong> $30/month — 1 user, basic invoicing and expense tracking</li>
+<li><strong>Essentials:</strong> $60/month — 3 users, bill management, time tracking</li>
+<li><strong>Plus:</strong> $90/month — 5 users, inventory tracking, project profitability</li>
+<li><strong>Advanced:</strong> $200/month — 25 users, custom roles, dedicated support</li>
+</ul>
+<p><strong>My recommendation:</strong> Most small businesses with fewer than 10 employees should start with Essentials or Plus. The Simple Start plan is too limited once you grow beyond a solo operation.</p>
+<p><a href="%5BAFFILIATE_LINK_QBO%5D"><strong>Start your QuickBooks free trial →</strong></a></p>
+<h3>Who Should Choose QuickBooks</h3>
+<ul>
+<li>Businesses with a CPA or bookkeeper (it&#39;s what they know)</li>
+<li>Product-based businesses that need inventory tracking</li>
+<li>Businesses with employees (payroll integration is smooth)</li>
+<li>Anyone who wants the widest selection of third-party integrations</li>
+<li>Businesses that need robust financial reporting</li>
+</ul>
+<hr>
+<h2>2. Xero — Best for Growing Businesses</h2>
+<p><a href="%5BAFFILIATE_LINK_XERO%5D"><strong>Try Xero →</strong></a></p>
+<p>Xero has grown from a scrappy New Zealand startup to a legitimate QuickBooks competitor. Its clean interface, unlimited users on all plans, and excellent inventory features make it especially appealing for growing businesses.</p>
+<h3>What Xero Does Best</h3>
+<p><strong>Unlimited users on every plan.</strong> This is Xero&#39;s killer feature. While QuickBooks charges more as you add users, Xero lets you invite your entire team — plus your accountant — at no extra cost. For businesses with multiple people who need financial access, this is a significant cost advantage.</p>
+<p><strong>Inventory management is superior.</strong> If you sell physical products, Xero&#39;s inventory tracking is more intuitive and detailed than QuickBooks. You get real-time stock levels, automatic cost-of-goods-sold calculations, and better purchase order management.</p>
+<p><strong>The interface is clean and modern.</strong> Xero feels like it was designed in 2025, not 2015. The dashboard gives you a clear snapshot of your financial position, and navigation is logical. New users often find Xero easier to learn than QuickBooks.</p>
+<p><strong>Bank reconciliation is streamlined.</strong> Xero&#39;s approach to bank reconciliation is slightly different from QuickBooks — and many users find it faster. The &quot;reconcile&quot; screen presents transactions one at a time, letting you match or categorize them quickly.</p>
+<p><strong>Multi-currency support is built in.</strong> If you do any international business, Xero handles multiple currencies much more gracefully than QuickBooks. Exchange rates update automatically, and foreign currency invoices are straightforward.</p>
+<h3>Where Xero Falls Short</h3>
+<p><strong>Fewer CPA/bookkeepers know it.</strong> In the US market, QuickBooks dominates. If you switch to Xero, you may need to find an accountant who&#39;s specifically experienced with it. This is less of an issue in the UK, Australia, and New Zealand, where Xero is the market leader.</p>
+<p><strong>Payroll requires a third-party app.</strong> Xero doesn&#39;t have built-in payroll in the US. You&#39;ll need to use Gusto, OnPay, or another payroll provider and integrate it. This works fine, but it&#39;s an extra step and cost.</p>
+<p><strong>The US integration ecosystem is smaller.</strong> While Xero connects with most major platforms, its integration library isn&#39;t as deep as QuickBooks in the US market. Most popular tools are covered, but niche industry-specific integrations may be missing.</p>
+<h3>Xero Pricing (2026)</h3>
+<ul>
+<li><strong>Starter:</strong> $15/month — 20 invoices, 5 bills, bank reconciliation</li>
+<li><strong>Standard:</strong> $42/month — Unlimited invoices and bills, multi-currency</li>
+<li><strong>Premium:</strong> $78/month — Multi-currency, expense claims, project tracking</li>
+</ul>
+<p><strong>My recommendation:</strong> The Starter plan&#39;s transaction limits make it impractical for most businesses. Go with Standard or Premium.</p>
+<p><a href="%5BAFFILIATE_LINK_XERO%5D"><strong>Start your Xero free trial →</strong></a></p>
+<h3>Who Should Choose Xero</h3>
+<ul>
+<li>Businesses with multiple team members who need access</li>
+<li>Product-based businesses with serious inventory needs</li>
+<li>Companies doing international business</li>
+<li>Business owners who value a clean, modern interface</li>
+<li>Businesses in industries where Xero has strong vertical integrations</li>
+</ul>
+<hr>
+<h2>3. FreshBooks — Best for Freelancers and Service Businesses</h2>
+<p><a href="%5BAFFILIATE_LINK_FRESHBOOKS%5D"><strong>Try FreshBooks →</strong></a></p>
+<p>FreshBooks started as an invoicing tool and evolved into a full accounting platform. It&#39;s still the best option if invoicing and client management are your primary needs — think consultants, designers, writers, photographers, and other service providers.</p>
+<h3>What FreshBooks Does Best</h3>
+<p><strong>Invoicing is gorgeous and powerful.</strong> FreshBooks creates the most professional-looking invoices of any platform on this list. Automatic payment reminders, online payment acceptance, recurring invoices, and late fee automation are all built in. Clients can pay directly from the invoice with a credit card or ACH transfer.</p>
+<p><strong>Time tracking is built in.</strong> If you bill by the hour, FreshBooks lets you track time directly in the app and convert tracked hours into invoices with one click. No need for a separate time-tracking tool.</p>
+<p><strong>Client experience is polished.</strong> FreshBooks includes a client portal where your customers can view invoices, make payments, and communicate with you. This level of professionalism helps service businesses look bigger and more established than they are.</p>
+<p><strong>Proposals and estimates.</strong> You can create professional proposals and estimates directly in FreshBooks, then convert them to invoices once the client approves. The workflow is seamless.</p>
+<p><strong>The mobile app is excellent.</strong> FreshBooks&#39; mobile app is arguably the best of any accounting platform. Time tracking, invoicing, expense capture, and basic reporting all work beautifully on a phone.</p>
+<h3>Where FreshBooks Falls Short</h3>
+<p><strong>It&#39;s not full double-entry accounting.</strong> FreshBooks has improved significantly, but it&#39;s still not a true double-entry accounting system in the way QuickBooks and Xero are. For simple businesses, this doesn&#39;t matter. For complex ones — multiple revenue streams, inventory, complex payables — it can be limiting.</p>
+<p><strong>Reporting is basic.</strong> FreshBooks gives you Profit &amp; Loss and basic tax reports, but it lacks the depth of QuickBooks or Xero. If you need detailed financial analysis, custom reports, or balance sheet reporting, you&#39;ll find FreshBooks frustrating.</p>
+<p><strong>Limited scalability.</strong> FreshBooks works great for freelancers and small service businesses. But if you&#39;re growing toward 20+ employees, multiple product lines, or complex operations, you&#39;ll likely outgrow it.</p>
+<p><strong>CPA compatibility is a concern.</strong> Many accountants aren&#39;t familiar with FreshBooks, and the data export options are more limited. Come tax time, your CPA may need to do extra work to get what they need.</p>
+<h3>FreshBooks Pricing (2026)</h3>
+<ul>
+<li><strong>Lite:</strong> $19/month — 5 billable clients, unlimited invoices</li>
+<li><strong>Plus:</strong> $33/month — 50 billable clients, proposals, recurring billing</li>
+<li><strong>Premium:</strong> $60/month — 500 billable clients, accounts payable</li>
+<li><strong>Select:</strong> Custom pricing — 500+ clients, dedicated support</li>
+</ul>
+<p><strong>My recommendation:</strong> If you have more than 5 clients, you&#39;ll need Plus right away. It&#39;s the sweet spot for most service businesses.</p>
+<p><a href="%5BAFFILIATE_LINK_FRESHBOOKS%5D"><strong>Start your FreshBooks free trial →</strong></a></p>
+<h3>Who Should Choose FreshBooks</h3>
+<ul>
+<li>Freelancers and solo consultants</li>
+<li>Service businesses that bill by the hour</li>
+<li>Creative professionals (designers, photographers, writers)</li>
+<li>Businesses where invoicing is the primary accounting need</li>
+<li>Anyone who wants the simplest possible setup</li>
+</ul>
+<hr>
+<h2>4. Wave — Best Free Accounting Software</h2>
+<p><a href="%5BAFFILIATE_LINK_WAVE%5D"><strong>Try Wave →</strong></a></p>
+<p>Wave is completely free for accounting, invoicing, and receipt scanning. That&#39;s not a typo, and it&#39;s not a limited trial. Wave makes money from payment processing and payroll — the core accounting features cost nothing.</p>
+<h3>What Wave Does Best</h3>
+<p><strong>It&#39;s actually free.</strong> No credit card required, no feature gates, no user limits. For a startup or side hustle that needs basic accounting without any budget, Wave is remarkable.</p>
+<p><strong>Setup is fast.</strong> You can go from zero to a functional accounting system in about 15 minutes. Connect your bank, set up your chart of accounts, and you&#39;re ready to go. No complex onboarding process.</p>
+<p><strong>Invoicing is solid for free software.</strong> Wave&#39;s invoices look professional, support online payments (for a processing fee), and include automatic reminders. For a free tool, the invoicing is surprisingly capable.</p>
+<p><strong>Receipt scanning works.</strong> The mobile app lets you photograph receipts and attach them to transactions. It&#39;s not as polished as QuickBooks&#39; version, but it works.</p>
+<h3>Where Wave Falls Short</h3>
+<p><strong>No inventory management.</strong> If you sell physical products, Wave is not the right choice. There&#39;s no inventory tracking at all.</p>
+<p><strong>Reporting is limited.</strong> You get the basics — Profit &amp; Loss, Balance Sheet, cash flow overview — but no custom reports, no aging reports, and limited filtering options.</p>
+<p><strong>Bank connections can be unreliable.</strong> Wave&#39;s bank feed connections are less stable than QuickBooks or Xero. Some users report frequent disconnections that require re-authentication.</p>
+<p><strong>Limited integrations.</strong> Wave is essentially a standalone product. It doesn&#39;t integrate with Shopify, PayPal, or most other business tools. If you need your accounting software to talk to other systems, this is a dealbreaker.</p>
+<p><strong>No phone support.</strong> Wave offers email and chat support, but there&#39;s no phone support option. For complex issues, this can be frustrating.</p>
+<p><strong>Your CPA may not love it.</strong> Wave&#39;s export options are limited, and its reporting isn&#39;t as detailed as what accountants prefer. Some CPAs will work with Wave data; others will ask you to switch platforms.</p>
+<h3>Wave Pricing (2026)</h3>
+<ul>
+<li><strong>Accounting:</strong> Free</li>
+<li><strong>Invoicing:</strong> Free</li>
+<li><strong>Receipt scanning:</strong> Free</li>
+<li><strong>Payments:</strong> 2.9% + $0.60 per credit card transaction; 1% per ACH transaction</li>
+<li><strong>Payroll:</strong> $20/month base + $6/employee/month (tax-service states); $40/month base + $6/employee (self-service states)</li>
+</ul>
+<h3>Who Should Choose Wave</h3>
+<ul>
+<li>Brand-new businesses with zero budget</li>
+<li>Side hustles and hobby businesses</li>
+<li>Very simple service businesses (fewer than 20 transactions/month)</li>
+<li>Businesses that want to test the waters before committing to paid software</li>
+</ul>
+<hr>
+<h2>How to Choose: A Decision Framework</h2>
+<p>Still not sure? Walk through these questions:</p>
+<h3>Question 1: What&#39;s your budget?</h3>
+<ul>
+<li><strong>$0/month</strong> → Wave</li>
+<li><strong>Under $30/month</strong> → Xero Starter or FreshBooks Lite</li>
+<li><strong>$30-90/month</strong> → QuickBooks Essentials/Plus or Xero Standard</li>
+<li><strong>$90+/month</strong> → QuickBooks Advanced or Xero Premium</li>
+</ul>
+<h3>Question 2: What type of business do you run?</h3>
+<ul>
+<li><strong>Freelancer/consultant</strong> → FreshBooks</li>
+<li><strong>Service business with employees</strong> → QuickBooks Online</li>
+<li><strong>Product-based/inventory</strong> → Xero or QuickBooks Plus</li>
+<li><strong>Side hustle/startup</strong> → Wave</li>
+<li><strong>International business</strong> → Xero</li>
+</ul>
+<h3>Question 3: Do you work with a CPA or bookkeeper?</h3>
+<ul>
+<li><strong>Yes</strong> → Ask them what they prefer (probably QuickBooks)</li>
+<li><strong>No, and I want easy DIY</strong> → FreshBooks or Wave</li>
+<li><strong>No, but I might hire one later</strong> → QuickBooks (easiest to hand off)</li>
+</ul>
+<h3>Question 4: How many people need access?</h3>
+<ul>
+<li><strong>Just me</strong> → Any platform works</li>
+<li><strong>2-5 people</strong> → QuickBooks Essentials/Plus or Xero (unlimited users)</li>
+<li><strong>5+ people</strong> → Xero (unlimited) or QuickBooks Advanced</li>
+</ul>
+<h2>Setting Up Your Accounting Software the Right Way</h2>
+<p>Whichever platform you choose, proper setup is critical. Here&#39;s what to do in your first week:</p>
+<h3>Step 1: Configure your chart of accounts</h3>
+<p>Don&#39;t just use the default chart of accounts. Customize it for your industry. Remove accounts you&#39;ll never use and add ones specific to your business. A clean chart of accounts makes everything easier down the line.</p>
+<h3>Step 2: Connect your bank accounts and credit cards</h3>
+<p>Link every account you use for business. The sooner you connect them, the sooner the software starts learning your transaction patterns.</p>
+<h3>Step 3: Set up your products or services</h3>
+<p>If you send invoices, configure your products and services list with descriptions and standard rates. This saves time on every future invoice.</p>
+<h3>Step 4: Configure sales tax</h3>
+<p>If you collect sales tax, set up your tax rates correctly from the start. Fixing sales tax errors retroactively is a nightmare.</p>
+<h3>Step 5: Import historical data</h3>
+<p>If you&#39;re switching from another platform (or from spreadsheets), import your existing data. Most platforms support CSV imports for customers, vendors, products, and opening balances.</p>
+<h3>Step 6: Invite your accountant</h3>
+<p>Give your CPA or bookkeeper access immediately. They can review your setup and catch configuration errors before they become problems.</p>
+<blockquote>
+<p><strong>Pro tip:</strong> I tell all my clients to spend 15 minutes every week categorizing transactions and reconciling their bank feeds. This small habit prevents the end-of-year scramble that costs you time and money.</p>
+</blockquote>
+<h2>Common Mistakes to Avoid</h2>
+<p>After helping hundreds of small businesses with their accounting software, here are the mistakes I see most often:</p>
+<ol>
+<li><p><strong>Choosing based on price alone.</strong> Wave is free, but if you spend 5 extra hours a month on manual work that QuickBooks would automate, you&#39;re not actually saving money.</p>
+</li>
+<li><p><strong>Not reconciling regularly.</strong> Your accounting software is only as accurate as your reconciliation habits. Monthly reconciliation catches errors early. Annual reconciliation creates nightmares.</p>
+</li>
+<li><p><strong>Using personal accounts for business.</strong> Keep business and personal finances completely separate. This is accounting 101, but I still see it constantly.</p>
+</li>
+<li><p><strong>Ignoring the mobile app.</strong> Every platform on this list has a mobile app. Use it. Capturing receipts and approving transactions on the go keeps your books current.</p>
+</li>
+<li><p><strong>Skipping the learning resources.</strong> QuickBooks, Xero, and FreshBooks all offer free training. Spend 2-3 hours learning the platform properly. It pays for itself within the first month.</p>
+</li>
+<li><p><strong>Not backing up your data.</strong> While cloud platforms handle backups automatically, you should export your data periodically. If you ever need to switch platforms, having clean exports makes migration much smoother.</p>
+</li>
+</ol>
+<h2>The Bottom Line</h2>
+<p>For <strong>most small businesses</strong>, <a href="%5BAFFILIATE_LINK_QBO%5D">QuickBooks Online</a> is the best choice. It has the deepest feature set, the best CPA compatibility, and the largest integration ecosystem.</p>
+<p>If you need <strong>unlimited users</strong> or do <strong>international business</strong>, <a href="%5BAFFILIATE_LINK_XERO%5D">Xero</a> is the smarter pick.</p>
+<p>If you&#39;re a <strong>freelancer or service provider</strong> who lives and dies by invoicing, <a href="%5BAFFILIATE_LINK_FRESHBOOKS%5D">FreshBooks</a> is purpose-built for you.</p>
+<p>And if you&#39;re <strong>just starting out</strong> with no budget, <a href="%5BAFFILIATE_LINK_WAVE%5D">Wave</a> is a legitimate option that lets you get your books in order for free.</p>
+<p>No matter which platform you choose, the most important thing is to actually use it consistently. The best accounting software in the world is useless if your data isn&#39;t current.</p>
+<hr>
+<p><em>This article was written by Sarah Chen, CPA. We may earn a commission if you sign up through our affiliate links, at no extra cost to you. We only recommend software we&#39;ve personally used with clients. <a href="/disclosure/">Full disclosure</a>.</em></p>
+
+    </div>
+
+    <footer class="article-footer">
+      {% if page.tags %}
+      <div class="article-tags">
+        {% for tag in page.tags %}
+        <span class="tag">#{{ tag }}</span>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="article-cta" id="starter-kit">
+        <div class="cta-box">
+          <h2>📚 Get Our Free Bookkeeping Starter Kit</h2>
+          <p>Everything you need to set up your small business books the right way — chart of accounts template, monthly checklist, and our top software recommendations.</p>
+          <form class="cta-form" action="#" method="POST">
+            <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit">Send Me the Kit →</button>
+          </form>
+          <p class="cta-fine-print">No spam. Unsubscribe anytime. We respect your inbox.</p>
+        </div>
+      </div>
+
+      <div class="article-share">
+        <strong>Found this helpful?</strong> Share it with a fellow business owner:
+        <div class="share-buttons">
+          <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url }}&text={{ page.title | uri_escape }}" target="_blank" rel="noopener" class="share-btn share-twitter">Twitter</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" rel="noopener" class="share-btn share-linkedin">LinkedIn</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url }}" target="_blank" rel="noopener" class="share-btn share-facebook">Facebook</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ page.author | default: site.author.name | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ site.title | jsonify }}
+  },
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ page.url | absolute_url }}"
+  }
+}
+</script>
